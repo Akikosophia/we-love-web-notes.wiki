@@ -4,7 +4,7 @@
 
 Aantekeningen
 
-Toegankelijkheid
+## Toegankelijkheid
 
 Snelheid van de tekst van iemand die blind is
 * Hoe bepaal je de hierachie
@@ -75,7 +75,7 @@ Design Thinking
 
 Design with us (dus samen met iemand die een beperking heeft)
 
-Docent Hva
+## Docent Hva
 
 Hij heeft zelf ook beperkingen en daardoor zet hij zich in
 voor de gemeente om  bepaalde dingen toegankelijker te maken voor mensen die een beperking hebben

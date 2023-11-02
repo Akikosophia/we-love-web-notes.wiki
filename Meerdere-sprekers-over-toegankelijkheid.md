@@ -4,7 +4,9 @@
 
 Aantekeningen
 
-## Toegankelijkheid
+## Johan Huijkman 
+
+Toegankelijkheid
 
 Snelheid van de tekst van iemand die blind is
 * Hoe bepaal je de hierachie
@@ -22,7 +24,9 @@ Wat als je niet goed begrijpt?
 * Patronen (bestaande)
 * Duidelijkheid, simpel houden
 
-## Inclusive Design More Than You Hear
+## Marie van de Vries 
+
+Inclusive Design More Than You Hear
 
 Handgebaar (was niet genoeg) in de app van NS
 
@@ -80,8 +84,7 @@ Design with us (dus samen met iemand die een beperking heeft)
 Hij heeft zelf ook beperkingen en daardoor zet hij zich in
 voor de gemeente om  bepaalde dingen toegankelijker te maken voor mensen die een beperking hebben
 
-Studenten hadden als opdracht een muziek instrument gemaakt die hij dus wel kon bespelen
-op zijn manier.
+Zijn studenten hebben als opdracht een muziek instrument gemaakt die hij kon bespelen
 
 
 

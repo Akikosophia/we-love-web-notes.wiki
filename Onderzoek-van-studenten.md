@@ -1,6 +1,7 @@
-# Student Anna kyra
 
-# HTML
+## Student Anna kyra
+
+### HTML
 
 Ze heeft in haar pagina copyright vermeld dat is iets wat ik zelf nog niet heb gedaan.
 
@@ -8,8 +9,7 @@ Ik zie dat ze in haar article geen naamgeving heeft toegepast in haar classes.
 
 [Voorbeeld](https://github.com/Anna-Kyra/the-client-website/blob/9b25984ed47f58d8f830aaa8e8f48b147b932fbe/index.html#L104-L127)
 
-
-# CSS
+### CSS
 
 Ze heeft in haar CSS psuedo element ::after en ::before gebruikt. 
 
@@ -33,10 +33,16 @@ Wat houden de dubbele punten in?
 * Het wordt vaak gebruikt om cosmetische inhoud toe te voegen aan een element met de content eigenschap. 
 * Het is standaard inline.
 
-## Voorbeeld
+### Voorbeeld
 <img width="772" alt="Scherm­afbeelding 2023-11-26 om 22 20 33" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/bdd3b90f-d7a8-4068-9cb2-ea9583e9e8cb">
 
-Ook heeft ze de scrollbar-gutter wat er voor zorgt dat je een scroll bar hebt in je pagina
+Ze de scrollbar-gutter gebruikt wat er voor zorgt dat je een scroll bar hebt in je pagina.
+
+Hier word ruimte voor de schuifbalk gereserveerd
+
+### Voorbeeld
+<img width="792" alt="Scherm­afbeelding 2023-11-27 om 11 03 12" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/bb450604-28b2-4ad0-a38e-7ca7c3fa0a6c">
+
 
 Wat doet een scrollbar-gutter?
 * in CSS biedt flexibiliteit om te bepalen hoe de ruimte die de browser gebruikt om een ​​schuifbalk weer te geven die interageert met de inhoud op het scherm.
@@ -51,9 +57,9 @@ Het mooie hiervan is dat we er nu voor kunnen zorgen dat:
 * Ik weet nu wat een psuedo elementen psuedo class is en waarvoor het gebruikt word.
 * Ik weet nu wat een scrollbar gutter is en wat het doet.
 
-# Documentatie (Wiki)
+### Documentatie (Wiki)
 
-## Bronnen
+### Bronnen
 
 * https://developer.mozilla.org/en-US/docs/Web/CSS/::after
 * https://www.w3schools.com/css/css_pseudo_elements.asp

@@ -4,6 +4,11 @@
 
 Ze heeft in haar pagina copyright vermeld dat is iets wat ik zelf nog niet heb gedaan.
 
+Ik zie dat ze in haar article geen naamgeving heeft toegepast in haar classes.
+
+[Voorbeeld](https://github.com/Anna-Kyra/the-client-website/blob/9b25984ed47f58d8f830aaa8e8f48b147b932fbe/index.html#L104-L127)
+
+
 # CSS
 
 Ze heeft in haar CSS psuedo element ::after en ::before gebruikt. 
@@ -53,6 +58,6 @@ Het mooie hiervan is dat we er nu voor kunnen zorgen dat:
 * https://developer.mozilla.org/en-US/docs/Web/CSS/::after
 * https://www.w3schools.com/css/css_pseudo_elements.asp
 * https://developer.mozilla.org/en-US/docs/Web/CSS/::after
-
 * https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter
+* https://css-tricks.com/almanac/properties/s/scrollbar-gutter/
 

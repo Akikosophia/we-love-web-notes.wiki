@@ -53,7 +53,7 @@ Het mooie hiervan is dat we er nu voor kunnen zorgen dat:
 * De inhoud wordt niet opnieuw geplaatst, afhankelijk van of er een schuifbalk is of niet
 * Er is een consistente ervaring voor gebruikers, ongeacht of ze overlay-schuifbalken hebben of niet.
 
-# Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
+### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
 * Ik weet nu wat een psuedo elementen psuedo class is en waarvoor het gebruikt word.
 * Ik weet nu wat een scrollbar gutter is en wat het doet.
 

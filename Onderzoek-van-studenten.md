@@ -43,7 +43,6 @@ Hier word ruimte voor de schuifbalk gereserveerd
 ### Voorbeeld
 <img width="792" alt="Scherm­afbeelding 2023-11-27 om 11 03 12" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/bb450604-28b2-4ad0-a38e-7ca7c3fa0a6c">
 
-
 Wat doet een scrollbar-gutter?
 * in CSS biedt flexibiliteit om te bepalen hoe de ruimte die de browser gebruikt om een ​​schuifbalk weer te geven die interageert met de inhoud op het scherm.
 * De specificatie beschrijft het als “ruimte reserveren voor de schuifbalk”. 
@@ -63,6 +62,7 @@ worden naar issues zodat er een beter onderscheid is van de feedback van de opdr
 ### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
 * Ik weet nu wat een psuedo elementen psuedo class is en waarvoor het gebruikt word.
 * Ik weet nu wat een scrollbar gutter is en wat het doet.
+* Ik heb ingezien dat als je werk goed documenteert zodat het voor een ander makkelijker is om te lezen (dat zou ik niet zo snel hebben gemerkt als ik deze opdracht niet had hoeven doen)
 
 ### Bronnen
 

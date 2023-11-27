@@ -72,3 +72,4 @@ worden naar issues zodat er een beter onderscheid is van de feedback van de opdr
 * https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter
 * https://css-tricks.com/almanac/properties/s/scrollbar-gutter/
 
+### Student 

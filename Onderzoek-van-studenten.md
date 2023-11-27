@@ -59,6 +59,10 @@ Het mooie hiervan is dat we er nu voor kunnen zorgen dat:
 
 ### Documentatie (Wiki)
 
+In haar wiki heeft ze volgorde aangehouden, ook de bronnen vermeld van de opdrachtgever. Alleen zie ik ook andere losse opdrachten in de wiki staan dat zou ik veranderen en bij de andere opdrachten plaatsen zodat duidelijk is dat het bij elkaar hoort.
+Bij de feedback van de living style guide word eigenlijk issues bedoeld dit zou aangepast kunnen
+worden naar issues zodat er een beter onderscheid is van de feedback van de opdrachtgever.
+
 ### Bronnen
 
 * https://developer.mozilla.org/en-US/docs/Web/CSS/::after

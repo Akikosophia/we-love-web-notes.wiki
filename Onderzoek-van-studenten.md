@@ -1,13 +1,11 @@
 
-## Student Anna kyra
+###  Student Anna kyra
 
 ### HTML
 
 Ze heeft in haar pagina copyright vermeld dat is iets wat ik zelf nog niet heb gedaan.
 
-Ik zie dat ze in haar article geen naamgeving heeft toegepast in haar classes.
-
-[Voorbeeld](https://github.com/Anna-Kyra/the-client-website/blob/9b25984ed47f58d8f830aaa8e8f48b147b932fbe/index.html#L104-L127)
+Ik zie dat ze in haar article geen naamgeving heeft toegepast in haar classes. [Voorbeeld](https://github.com/Anna-Kyra/the-client-website/blob/9b25984ed47f58d8f830aaa8e8f48b147b932fbe/index.html#L104-L127)
 
 ### CSS
 
@@ -91,7 +89,13 @@ maar wel uitgebreid var properties gebruikt.
 
 <img width="791" alt="Scherm­afbeelding 2023-11-27 om 11 54 40" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/7c18ba2f-cb20-479f-b5b2-191881fa2513">
 
-[Voorbeeld](https://github.com/Akikosophia/look-and-feel-corporate-identity/blob/7af98fb95c691565c60e6f4eff35029ecb038355/style.css#L7-L9) in mijn code
+[Voorbeeld](https://github.com/Akikosophia/look-and-feel-corporate-identity/blob/7af98fb95c691565c60e6f4eff35029ecb038355/style.css#L7-L9) van mijn code
+
+In de media queries is hier [Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L511) max width gebruikt alleen voor de andere media queries
+is er min-width gebruikt.[Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L533)
+
+[Voorbeeld](https://github.com/Akikosophia/look-and-feel-corporate-identity/blob/33486c95770fb93c1b6e8712d95b3795e4d16790/style.css#L168-L258) van mijn code.
+Ik heb alleen min-width gebruikt omdat ik mobile first heb gewerkt
 
 ### Documentatie (wiki)
 
@@ -100,7 +104,21 @@ In de wiki op de home page staat de volgorde goed aangegeven ook leuk met emoji'
 ### Bronnen
 * https://developer.mozilla.org/en-US/docs/Web/CSS/var
 * https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt
+* media queries link?
 
 ### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
 * Ik zie ook dat er filmpjes in staan in de wiki dat is iets wat ik niet heb dat kan wel een leuke toevoeging zijn om duidelijk te laten zien wat ik heb gemaakt
 * Ik heb geleerd dat ik custom properties nog uitgebreider kan maken
+
+### Student 
+
+### HTML
+
+### CSS
+
+### Documentatie (wiki)
+
+### Bronnen 
+
+### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
+

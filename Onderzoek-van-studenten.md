@@ -72,4 +72,35 @@ worden naar issues zodat er een beter onderscheid is van de feedback van de opdr
 * https://developer.mozilla.org/en-US/docs/Web/CSS/scrollbar-gutter
 * https://css-tricks.com/almanac/properties/s/scrollbar-gutter/
 
-### Student 
+### Student Gita
+
+### HTML
+
+In de img staat een alt atribute alleen die is nog niet ingevuld [Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/index.html#L62)
+
+De html image eigenschap alt biedt reservetekst (alternatieve tekst) die wordt weergegeven wanneer de afbeelding die door het img element is opgegeven, niet is geladen.
+
+Misschien wel de belangrijkste reden om de alteigenschap te gebruiken is het ondersteunen van de toegankelijkheid, aangezien de alt tekst kan worden gebruikt door schermlezers en andere ondersteunende technologieën om mensen met een handicap te helpen volledig gebruik te maken van uw inhoud. Het wordt voorgelezen of naar een braille-uitvoerapparaat gestuurd, bijvoorbeeld ter ondersteuning van blinde of slechtziende gebruikers.
+
+### CSS
+
+Ze heeft in haar CSS comments omschreven 
+
+In de :root kunnen de kleuren wat duidelijk aangeven worden wat bijvoorbeeld primary en secundaire kleuren zijn [Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L1-L25)
+maar wel uitgebreid var properties gebruikt.
+
+<img width="791" alt="Scherm­afbeelding 2023-11-27 om 11 54 40" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/7c18ba2f-cb20-479f-b5b2-191881fa2513">
+
+[Voorbeeld](https://github.com/Akikosophia/look-and-feel-corporate-identity/blob/7af98fb95c691565c60e6f4eff35029ecb038355/style.css#L7-L9) in mijn code
+
+### Documentatie (wiki)
+
+In de wiki op de home page staat de volgorde goed aangegeven ook leuk met emoji's alleen als ik op de sidebar druk dan klopt alleen de volgorde niet meer. Ik zie ook dat er filmpjes in staan dat is iets wat ik niet heb dat kan wel een leuke toevoeging zijn.
+
+### Bronnen
+* https://developer.mozilla.org/en-US/docs/Web/CSS/var
+* https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt
+
+### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
+* Ik zie ook dat er filmpjes in staan in de wiki dat is iets wat ik niet heb dat kan wel een leuke toevoeging zijn om duidelijk te laten zien wat ik heb gemaakt
+* Ik heb geleerd dat ik custom properties nog uitgebreider kan maken

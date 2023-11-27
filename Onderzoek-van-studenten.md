@@ -53,15 +53,16 @@ Het mooie hiervan is dat we er nu voor kunnen zorgen dat:
 * De inhoud wordt niet opnieuw geplaatst, afhankelijk van of er een schuifbalk is of niet
 * Er is een consistente ervaring voor gebruikers, ongeacht of ze overlay-schuifbalken hebben of niet.
 
-### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
-* Ik weet nu wat een psuedo elementen psuedo class is en waarvoor het gebruikt word.
-* Ik weet nu wat een scrollbar gutter is en wat het doet.
-
 ### Documentatie (Wiki)
 
 In haar wiki heeft ze volgorde aangehouden, ook de bronnen vermeld van de opdrachtgever. Alleen zie ik ook andere losse opdrachten in de wiki staan dat zou ik veranderen en bij de andere opdrachten plaatsen zodat duidelijk is dat het bij elkaar hoort.
 Bij de feedback van de living style guide word eigenlijk issues bedoeld dit zou aangepast kunnen
 worden naar issues zodat er een beter onderscheid is van de feedback van de opdrachtgever.
+
+
+### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
+* Ik weet nu wat een psuedo elementen psuedo class is en waarvoor het gebruikt word.
+* Ik weet nu wat een scrollbar gutter is en wat het doet.
 
 ### Bronnen
 

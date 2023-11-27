@@ -89,6 +89,16 @@ maar wel uitgebreid var properties gebruikt.
 
 <img width="791" alt="Scherm­afbeelding 2023-11-27 om 11 54 40" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/7c18ba2f-cb20-479f-b5b2-191881fa2513">
 
+Waarvoor gebruik je custom properties?
+* Complexe websites bevatten zeer grote hoeveelheden CSS, en dit resulteert vaak in veel herhaalde CSS-waarden. 
+* Het is bijvoorbeeld gebruikelijk dat dezelfde kleur op honderden verschillende plaatsen in stylesheets wordt gebruikt. 
+* Het wijzigen van een kleur die op veel plaatsen wordt gedupliceerd, vereist zoeken en vervangen in alle regels en CSS-bestanden. (dat kost veel tijd)
+
+Wat zijn de voordelen van custom properties?
+* Met aangepaste eigenschappen kan een waarde op één plaats worden gedefinieerd en vervolgens op meerdere andere plaatsen worden verwezen, zodat er gemakkelijker mee kan worden gewerkt.
+*  Een ander voordeel is de leesbaarheid en semantiek. 
+* Het is bijvoorbeeld --main-text-colorgemakkelijker te begrijpen dan de hexadecimale kleur #00ff00, vooral als de kleur in verschillende contexten wordt gebruikt.
+
 [Voorbeeld](https://github.com/Akikosophia/look-and-feel-corporate-identity/blob/7af98fb95c691565c60e6f4eff35029ecb038355/style.css#L7-L9) van mijn code
 
 In de media queries is hier [Voorbeeld](https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L511) max width gebruikt alleen voor de andere media queries
@@ -104,21 +114,49 @@ In de wiki op de home page staat de volgorde goed aangegeven ook leuk met emoji'
 ### Bronnen
 * https://developer.mozilla.org/en-US/docs/Web/CSS/var
 * https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt
-* media queries link?
+* https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties
 
 ### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
 * Ik zie ook dat er filmpjes in staan in de wiki dat is iets wat ik niet heb dat kan wel een leuke toevoeging zijn om duidelijk te laten zien wat ik heb gemaakt
 * Ik heb geleerd dat ik custom properties nog uitgebreider kan maken
 
-### Student 
+### Student Inez
 
 ### HTML
 
+Ze heeft in haar article nog geen naamgeving in haar class [Voorbeeld](https://github.com/Einanas/the-client-website/blob/e0ada624aa0d105dc62406255af02829adb66a10/about.html#L41)
+
+Er worden veel br gebruikt [Voorbeeld](https://github.com/Einanas/the-client-website/blob/e0ada624aa0d105dc62406255af02829adb66a10/about.html#L28-L32)
+
+Wat doet een br element?
+* Het creëren van een regeleinde in een tekstblok. 
+* Als zodanig heeft het geen eigen afmetingen of visuele output. 
+* Je kunt er heel weinig aan doen om het te stylen.
+
+Waar gebruik je het br element voor?
+* Het is handig voor het schrijven van een gedicht of een toespraak, waarbij de verdeling van de regels belangrijk is.
+
+Nadelen van br element?
+* Je kunt zelf een margin br element instellen om de afstand tussen de tekstregels in het blok te vergroten, maar dit is een slechte gewoonte: je moet de line-height eigenschap gebruiken die voor dat doel is ontworpen.
+* Het is niet toegankelijk voor screenreaders.
+
+Ik zie dat de gesloten html tag er twee keer in staat [Voorbeeld](https://github.com/Einanas/the-client-website/blob/e0ada624aa0d105dc62406255af02829adb66a10/about.html#L2)
+
 ### CSS
+
+Wat is een checkbox type-element?
+* checkbox worden standaard weergegeven als vakjes die worden aangevinkt wanneer ze worden geactiveerd, zoals je zou kunnen zien in een officieel papieren overheidsformulier. 
+* Het exacte uiterlijk is afhankelijk van de configuratie van het besturingssysteem waaronder de browser draait. Over het algemeen is dit een vierkant, maar het kan afgeronde hoeken hebben. 
+* Met een selectievakje kunt u afzonderlijke waarden selecteren voor indiening in een formulier (of niet).
+
+De CSS Pseudo-classes selector vertegenwoordigt elk radio- ( ), checkbox- ( ) of optie- element ( in a ) dat is aangevinkt of naar een status is geschakeld.:checked
 
 ### Documentatie (wiki)
 
 ### Bronnen 
+* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br
+* https://www.w3schools.com/tags/tag_br.asp
+* https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox
 
 ### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
 

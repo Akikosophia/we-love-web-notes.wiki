@@ -144,12 +144,20 @@ Ik zie dat de gesloten html tag er twee keer in staat [Voorbeeld](https://github
 
 ### CSS
 
-Wat is een checkbox type-element?
+Wat is een checkbox?
 * checkbox worden standaard weergegeven als vakjes die worden aangevinkt wanneer ze worden geactiveerd, zoals je zou kunnen zien in een officieel papieren overheidsformulier. 
 * Het exacte uiterlijk is afhankelijk van de configuratie van het besturingssysteem waaronder de browser draait. Over het algemeen is dit een vierkant, maar het kan afgeronde hoeken hebben. 
 * Met een selectievakje kunt u afzonderlijke waarden selecteren voor indiening in een formulier (of niet).
 
+Waar gebruik je de checkbox voor?
+* 
+
 De CSS Pseudo-classes selector vertegenwoordigt elk radio- ( ), checkbox- ( ) of optie- element ( in a ) dat is aangevinkt of naar een status is geschakeld.:checked
+
+Voorbeeld
+<img width="539" alt="Scherm­afbeelding 2023-11-27 om 19 28 33" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/f08e4368-09f5-46fd-b678-72a3d6d8d358">
+
+
 
 ### Documentatie (wiki)
 
@@ -157,6 +165,9 @@ De CSS Pseudo-classes selector vertegenwoordigt elk radio- ( ), checkbox- ( ) of
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br
 * https://www.w3schools.com/tags/tag_br.asp
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox
+* https://developer.mozilla.org/en-US/docs/Web/CSS/:checked
 
 ### Wat heb ik hier van geleerd en welke dingen voeg ik toe aan mijn eigen werk?
+* Ik heb geleerd wat een checkbox is en wat het doet
+* Ik heb geleerd wat een br element doet en waarvoor het bedoeld is
 

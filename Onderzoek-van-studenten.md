@@ -157,8 +157,6 @@ De CSS Pseudo-classes selector vertegenwoordigt elk radio- ( ), checkbox- ( ) of
 Voorbeeld
 <img width="539" alt="Scherm­afbeelding 2023-11-27 om 19 28 33" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/f08e4368-09f5-46fd-b678-72a3d6d8d358">
 
-
-
 ### Documentatie (wiki)
 
 ### Bronnen 

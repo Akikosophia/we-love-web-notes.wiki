@@ -149,15 +149,16 @@ Wat is een checkbox?
 * Het exacte uiterlijk is afhankelijk van de configuratie van het besturingssysteem waaronder de browser draait. Over het algemeen is dit een vierkant, maar het kan afgeronde hoeken hebben. 
 * Met een selectievakje kunt u afzonderlijke waarden selecteren voor indiening in een formulier (of niet).
 
-Waar gebruik je de checkbox voor?
-* 
-
 De CSS Pseudo-classes selector vertegenwoordigt elk radio- ( ), checkbox- ( ) of optie- element ( in a ) dat is aangevinkt of naar een status is geschakeld.:checked
 
 Voorbeeld
 <img width="539" alt="Scherm­afbeelding 2023-11-27 om 19 28 33" src="https://github.com/Akikosophia/we-love-web-notes/assets/144008863/f08e4368-09f5-46fd-b678-72a3d6d8d358">
 
 ### Documentatie (wiki)
+
+In de wiki staat alleen analyseren van def - livecycle dit kan wat uitgebreider worden door de andere erbij toe te voegen
+
+Zie hier voorbeeld [Mijn wiki](https://github.com/Akikosophia/the-client-website/wiki)
 
 ### Bronnen 
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/br
